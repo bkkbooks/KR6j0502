@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0502/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 摩訶毘盧遮那如來定惠均等入三昧耶身雙身大聖歡喜天菩薩修行祕密法儀軌
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1271.xml
+    old_id: T21n1271
+hash: sha256:300ac3a865642275940d06c74a7ee783669d54189dc24de6f8a51dd7f27dac83

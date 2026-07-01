@@ -1,0 +1,43 @@
+canonical_identifier: bkk:krp/KR6j0502/v1
+canonical_location: https://kanripo.org/bkk/KR6j0502/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 摩訶毘盧遮那如來定惠均等入三昧耶身雙身大聖歡喜天菩薩修行祕密法儀軌
+  identifiers:
+    alt_id:
+    - T21n1271
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1271.xml
+    old_id: T21n1271
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0502_000.yaml, hash: 'sha256:300ac3a865642275940d06c74a7ee783669d54189dc24de6f8a51dd7f27dac83'}
+  - {seq: 1, filename: KR6j0502_001.yaml, hash: 'sha256:eb709dea7f00bea09fc1fa79ea37ba274ae7556ac7e1eb0da5978be2f2505274'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0502_001.markers.yaml, hash: 'sha256:58b826dea21e17bf88b6421fa71307e750fde0662679fe18b7e780c781853321'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0502_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1084
+  label: '摩訶毘盧遮那如來定惠均等入
+
+    三昧耶身雙身大聖歡喜天菩薩
+
+    修行祕密法儀軌'
+  type: juan
+  level: 1
+hash: sha256:16e97ff3f763dbeebd847a1c5be40107b4d867cc4c00695b780e0089b8701e09
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: T
