@@ -17,9 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6j0502_000.yaml, hash: 'sha256:300ac3a865642275940d06c74a7ee783669d54189dc24de6f8a51dd7f27dac83'}
-  - {seq: 1, filename: KR6j0502_001.yaml, hash: 'sha256:eb709dea7f00bea09fc1fa79ea37ba274ae7556ac7e1eb0da5978be2f2505274'}
+  - {seq: 1, filename: KR6j0502_001.yaml, hash: 'sha256:746d92cb509052530811ac17a13060ff1892a5ab1d57e46ee4abd8a14dd8e5ac'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0502_001.markers.yaml, hash: 'sha256:58b826dea21e17bf88b6421fa71307e750fde0662679fe18b7e780c781853321'}
+  - {seq: 0, role: markers, filename: assets/KR6j0502_000.markers.yaml, hash: 'sha256:54147e072b38e7ffae297d1b7002f46f19a33724caa89e5fe793cd7ef40e1f69'}
+  - {seq: 1, role: markers, filename: assets/KR6j0502_001.markers.yaml, hash: 'sha256:84e946a805a0c408b7c220b022c5037991fd8fc09e9e586618f5553c525fe00e'}
 table_of_contents:
 - ref:
     seq: 1
@@ -35,9 +36,6 @@ table_of_contents:
     修行祕密法儀軌'
   type: juan
   level: 1
-hash: sha256:16e97ff3f763dbeebd847a1c5be40107b4d867cc4c00695b780e0089b8701e09
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:2a6768ab9a9a0a6b5eb80e9ff6301495f1e3b5ee23a11d36f0f1d0d30886bcc1
 editions:
 - short: T
