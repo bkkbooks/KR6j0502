@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0502/v1
 canonical_location: https://kanripo.org/bkk/KR6j0502/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 摩訶毘盧遮那如來定惠均等入三昧耶身雙身大聖歡喜天菩薩修行祕密法儀軌
   identifiers:
@@ -17,10 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6j0502_000.yaml, hash: 'sha256:300ac3a865642275940d06c74a7ee783669d54189dc24de6f8a51dd7f27dac83'}
-  - {seq: 1, filename: KR6j0502_001.yaml, hash: 'sha256:746d92cb509052530811ac17a13060ff1892a5ab1d57e46ee4abd8a14dd8e5ac'}
+  - {seq: 1, filename: KR6j0502_001.yaml, hash: 'sha256:0303ecca943ade1a3248739eab91025eff940140da9eff96d4d31990080b8cd6'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0502_000.markers.yaml, hash: 'sha256:54147e072b38e7ffae297d1b7002f46f19a33724caa89e5fe793cd7ef40e1f69'}
-  - {seq: 1, role: markers, filename: assets/KR6j0502_001.markers.yaml, hash: 'sha256:84e946a805a0c408b7c220b022c5037991fd8fc09e9e586618f5553c525fe00e'}
+  - {seq: 1, role: markers, filename: assets/KR6j0502_001.markers.yaml, hash: 'sha256:5b7b8143504c86ec41584f8584681ff8225310aae737cc05a7829ca2e054a92b'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,6 +36,9 @@ table_of_contents:
     修行祕密法儀軌'
   type: juan
   level: 1
-hash: sha256:2a6768ab9a9a0a6b5eb80e9ff6301495f1e3b5ee23a11d36f0f1d0d30886bcc1
+hash: sha256:777cd79dbab26fe5397c2898166d85cde06280879d2b5f565460122d65d72d1e
 editions:
 - short: T
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
